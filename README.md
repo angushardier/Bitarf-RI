@@ -53,6 +53,9 @@ This is a product of cognitive automation. Interact with codes, prompts, and bui
 4. 文件預設值、設定表、列印 UI 與繁體中文文案。
 5. 另行建立測試並以實機驗證封包、CRC、濃度、走紙與長文件節流。
 
+## 版本
+此專案以 Bitarf 1.1 為基礎。預計不隨 Bitarf app 更新。
+
 ## 致謝
 
 Bitarf RI 的自動化程式在編寫時，從以下專案獲得啟發：
@@ -63,4 +66,4 @@ Bitarf RI 的自動化程式在編寫時，從以下專案獲得啟發：
 不得將 Bitarf RI 品牌改為 Bitarf。除此之外，Fork 專案後你愛幹嘛幹嘛。
 
 
-##### 2026 Instructed by PY Cognitive Automations in Taiwan
+##### 2026 Instructed by PY Cognition Automatives in Taiwan
